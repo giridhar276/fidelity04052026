@@ -1,0 +1,221 @@
+
+C - datatypes 
+----------------
+int 
+float
+char
+double 
+
+
+** Everything in Python is object ** 
+** Every object contains methods **
+
+
+python objects 
+--------
+
+number 
+-------
+number can be integer or decimal or octal.
+
+aval = 10
+bval = 34.43
+
+string 
+-------
+string is defined in single or double or triple quotes.
+
+aname = 'python'
+bname = "java programming"
+cname = """unix shell scripting"""
+
+
+list  ( array in C)
+------
+list contains set of elements.
+elements can be numbers or strings or any combination.
+
+alist = [10,20,30,40]
+blist = [{"name":"ram","age":10},{"name":"rita","age":40}]
+
+
+
+tuple  ( immutable or unchangeable or uneditable )
+-------
+tuple contains set of elements.
+tuple is defined in ().
+*** Elements inside tuple cannot be modified directly ***
+
+atup = (10,20,30,40)
+
+
+
+dictionary  ( hash    associtiativearray  hashmap  map   hashabale  dict  json  mutablemap  )
+------------
+dictionary contains elements in the form of keys and values .
+
+syntax:   object = { key:value , key:value , key:value }
+example:   book  =  { "chap1":10 , "chap2":20  , "chap3":30}
+
+
+index 
+---------
+chap1   10
+chap2   20
+chap3   30
+chap4   40
+
+
+
+
+
+set ( venn diagrams in schooling)
+----
+set is UNORDERED collection of UNIQUE elements of same type .
+
+
+aset = {10,10,10,20,30,30,30}
+
+
+
+
+conditional statements 
+--------------------------
+if 
+if-else 
+if-elif-elif-elif-elif-else 
+
+control statements 
+--------------------
+for loop
+while loop
+
+
+
+
+builtin functions 
+=========================
+print()
+range()
+input()
+max()
+min()
+sum()
+id()
+isinstance()
+type()
+help()
+dir()
+
+typecasting functions 
+------------------------
+int()
+float()
+list()
+str()
+tuple()
+dict()
+set()
+
+
+How to display all the list of builtin functions ?
+-------------------------
+online document
+offline help
+
+
+
+There are 2 types of functions 
+------------------------------
+
+- builtin functions 
+- user defined functions 
+
+
+
+user defined functions 
+----------------------------
+- code resuability 
+- we define the block once and call it for multiple times 
+- better code organization 
+- avoiding repetitions 
+- improves readability 
+- easy debugging 
+
+
+
+
+def display(a,b):
+    print(a,b)
+dislay(10,20)
+
+
+
+passing arguments 
+-------------------
+fixed arguments 
+default arguments 
+keyword arguments 
+variable length arguments 
+
+
+
+example:
+write a aprogram to connect to database and insert all the records from the file to datbase.
+
+
+
+method1:
+------------
+without using any functtions 
+
+
+method2: ( we are going to break down the requirement into blocks)
+-------------------
+
+def read_file():
+    ###
+def connect_db():
+    ###
+def validate():
+    ####
+def insert_db():
+    ###
+def close_connections():
+    ###
+
+
+
+
+We are NOT supposed to install any packages in base python(global or default)
+
+
+differnt tools for  creating virtual environement
+-------------------------
+venv  ( default with python and most generaly used)
+virtulenv 
+conda 
+uv 
+poetry
+
+
+steps for creating virtual environements ( using venv library)
+-------------------------------------------
+
+step1: create virtual environement
+python -m venv myenv1
+
+step2: activate your virtual environement
+.\myenv1\Scripts\activate
+
+step3: you can start working 
+
+step4: deactivate your environement
+deactivate 
+
+
+########################
+# decorators in python
+#########################
+decorators in python are functions that modify or enhance another function
+without changing its original code .
